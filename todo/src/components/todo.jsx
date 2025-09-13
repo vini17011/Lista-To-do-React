@@ -1,0 +1,17 @@
+function Todo({ todo, removeTodo, completeTodo}) {
+    return (
+        <div className="todo" style={{textDecoration: todo.isCompleted ? "line-through" : ""}}>
+            <p>{todo.text}</p>
+
+
+            <div>
+                <p>({todo.category})</p>
+                <button className="complete" onClick={() => completeTodo(todo.id)}>Completar</button>
+                <button className="remove" onClick={() => removeTodo(todo.id)}>X</button>
+            </div>
+        </div>
+
+    );
+}
+
+export default Todo;
